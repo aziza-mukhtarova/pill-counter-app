@@ -1,0 +1,70 @@
+# ------------------------------
+# 🧠 Python & Streamlit project
+# ------------------------------
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+.settings/
+
+# Streamlit specific
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# ------------------------------
+# 🧩 Machine Learning files
+# ------------------------------
+
+# YOLO training outputs
+runs/
+weights/
+checkpoints/
+exp*/           # YOLO experiment folders
+*.pt            # Model weights (like last.pt, best.pt)
+
+# Large datasets and augmented images
+dataset/
+data/
+*.zip
+*.tar
+*.rar
+*.7z
+
+# ------------------------------
+# 🧰 Dependency & build
+# ------------------------------
+
+# Python package builds
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ------------------------------
+# 🚫 System files
+# ------------------------------
+
+Thumbs.db
+Desktop.ini
+
+    
